@@ -3,7 +3,6 @@ package com.insurance.aurelia_system.pms.specification;
 import com.insurance.aurelia_system.pms.entity.Policy;
 import org.springframework.data.jpa.domain.Specification;
 
-import java.sql.Timestamp;
 import java.time.LocalDateTime;
 import java.util.UUID;
 
